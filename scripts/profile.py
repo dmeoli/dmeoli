@@ -88,15 +88,18 @@ THEMES = {
 }
 
 # the ground and the border of the cards of each section, a scale of the
-# purple from the projects to the earlier ones, and the gold of the gists,
-# so that a card stands out from the page and tells its section
+# purple that runs from the organizations at the top down to the tools, and
+# the gold of the gists, so that a card stands out from the page, tells its
+# section, and gives the most weight to the organizations
 KINDS = {
+    'organizations': {'light': ('#e4d7f0', '#c0a6db'),
+                      'dark': ('#382550', '#573382')},
     'projects': {'light': ('#ede5f4', '#cab3de'),
                  'dark': ('#302143', '#4a2a6a')},
-    'tools': {'light': ('#f4eff8', '#d9c9e8'),
-              'dark': ('#2b1f3c', '#40265c')},
-    'earlier': {'light': ('#f9f7fc', '#e7ddf0'),
-                'dark': ('#1e162a', '#37234e')},
+    'earlier': {'light': ('#f4eff8', '#d9c9e8'),
+                'dark': ('#2b1f3c', '#40265c')},
+    'tools': {'light': ('#f9f7fc', '#e7ddf0'),
+              'dark': ('#1e162a', '#37234e')},
     'gist': {'light': ('#f9f3e3', '#e3d3a4'),
              'dark': ('#272114', '#5e5132'),
              'glow': ('#846f2d', '#e0c97f', '#846f2d')},
@@ -275,7 +278,7 @@ def frame(w, h, c, k, kind, label):
     if vertical:
         out.append('<rect class="accent" x="0.5" y="12" width="%d" '
                    'height="%d" rx="1.5" fill="url(#glow)"/>'
-                   % (4 if kind == 'projects' else 3, h - 24))
+                   % (4 if kind == 'organizations' else 3, h - 24))
     else:
         out.append('<rect class="accent" x="12" y="0.5" width="%d" '
                    'height="3" rx="1.5" fill="url(#glow)"/>' % (w - 24))
