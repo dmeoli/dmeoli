@@ -309,6 +309,31 @@ def card(repo, theme, k=0, kind='projects'):
     return '\n'.join(out) + '\n'
 
 
+def org_card(org, theme, k=0, kind='projects'):
+    """A card of an organization, in the layout of the repository ones:
+    the mark of an organization chart in the place of the repository icon,
+    the login as the name, and the number of the public repositories in
+    the place of the stars and the forks."""
+    c = colors(theme, kind)
+    w, h = 400, 120
+    out = frame(w, h, c, k, kind, org['name'])
+    out.append('<g transform="translate(16,16)" fill="%s">'
+               '<circle cx="8" cy="2.5" r="2"/>'
+               '<circle cx="2.5" cy="13.5" r="2"/>'
+               '<circle cx="13.5" cy="13.5" r="2"/>'
+               '<path fill="none" stroke="%s" stroke-width="1.3" '
+               'd="M8 4.5V9.5M2.5 9.5H13.5M2.5 9.5V11.5M13.5 9.5V11.5"/>'
+               '</g>' % (c['muted'], c['muted']))
+    out.append('<text x="40" y="29" font-size="14" font-weight="600" '
+               'fill="%s">%s</text>' % (c['link'], escape(org['name'])))
+    for i, line in enumerate(wrap(org['description'], 60, 2)):
+        out.append('<text x="16" y="%d" font-size="12" fill="%s">%s</text>'
+                   % (54 + 18 * i, c['muted'], escape(line)))
+    out += footer(16, 100, c, '', ((ICON_REPO, org['repos']),))
+    out += ['</g>', '</svg>']
+    return '\n'.join(out) + '\n'
+
+
 def gist_card(g, theme, k=0):
     """A card of a gist: the code icon, the name in monospace as a file,
     the accent on the top and the language."""
@@ -385,6 +410,18 @@ def repo_data(full):
     return data
 
 
+def org_data(login):
+    """The fields of a card of the organization login, as GitHub has them:
+    its name (the login), its description and the number of its public
+    repositories, so that a whole organization can stand in a card in the
+    place of one of its repositories."""
+    o = get('/orgs/' + login)
+    return {'name': o.get('login') or login,
+            'description': o.get('description') or '',
+            'repos': o.get('public_repos') or 0,
+            'url': o['html_url']}
+
+
 def software(root):
     """The sections of projects.yml: the cards of their repositories,
     written in assets/cards, the markdown that shows them two a row under
@@ -399,6 +436,15 @@ def software(root):
         for k, entry in enumerate(sec['repos']):
             if isinstance(entry, str):
                 entry = {'repo': entry}
+            if 'org' in entry:
+                org = org_data(entry['org'])
+                slug = entry['org']
+                write_themes(root, 'assets/cards/' + slug,
+                             lambda theme: org_card(org, theme, k, kind))
+                entries.append({'name': org['name'], 'url': org['url'],
+                                'card': 'assets/cards/' + slug,
+                                'note': entry.get('note')})
+                continue
             repo = repo_data(entry['repo'])
             slug = entry['repo'].replace('/', '-')
             write_themes(root, 'assets/cards/' + slug,

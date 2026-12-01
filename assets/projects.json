@@ -20,12 +20,12 @@
      }
     },
     {
-     "name": "aima-python",
-     "url": "https://github.com/aimacode/aima-python",
-     "card": "assets/cards/aimacode-aima-python",
+     "name": "aimacode",
+     "url": "https://github.com/aimacode",
+     "card": "assets/cards/aimacode",
      "note": {
-      "en": "Maintainer, with {who}, since 2019.",
-      "it": "Maintainer, con {who}, dal 2019.",
+      "en": "Maintainer of aima-python, with {who}, since 2019.",
+      "it": "Maintainer di aima-python, con {who}, dal 2019.",
       "who": "P. Norvig",
       "url": "https://norvig.com/"
      }
