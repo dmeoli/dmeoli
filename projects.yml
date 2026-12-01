@@ -4,24 +4,16 @@
 # repository worth showing goes in a section, whose emoji goes before its
 # title. A repository may carry a note for the personal page, in the two
 # languages, where {who} becomes a link to the page of a person (who, url).
+# An entry may instead be a whole organization (org: login), drawn as one
+# card that links to its page and carries the number of its repositories;
+# a description: on it overrides the one GitHub gives, for an organization
+# that has none.
 
 sections:
   - id: projects
     title: {en: Projects, it: Progetti}
     emoji: "\U0001F52C"
     repos:
-      - repo: SMSpp-Project/smspp-project
-        note:
-          en: Co-lead maintainer, with {who}, since 2021.
-          it: Co-lead maintainer, con {who}, dal 2021.
-          who: A. Frangioni
-          url: https://pages.di.unipi.it/frangio/
-      - org: aimacode
-        note:
-          en: Maintainer of aima-python, with {who}, since 2019.
-          it: Maintainer di aima-python, con {who}, dal 2019.
-          who: P. Norvig
-          url: https://norvig.com/
       - repo: qpsolvers/qpsolvers
         note:
           en: Contributor since 2020, and co-author of its citation.
@@ -35,6 +27,23 @@ sections:
       - optiml
       - SPSUnipi/pySMSpp
       - SPSUnipi/pypsa2smspp
+  - id: organizations
+    title: {en: Organizations, it: Organizzazioni}
+    emoji: "\U0001F3E2"
+    repos:
+      - org: SMSpp-Project
+        description: A C++ framework for structured large-scale optimization and its submodules.
+        note:
+          en: Co-lead maintainer, with {who}, since 2021.
+          it: Co-lead maintainer, con {who}, dal 2021.
+          who: A. Frangioni
+          url: https://pages.di.unipi.it/frangio/
+      - org: aimacode
+        note:
+          en: Maintainer of aima-python, with {who}, since 2019.
+          it: Maintainer di aima-python, con {who}, dal 2019.
+          who: P. Norvig
+          url: https://norvig.com/
   - id: earlier
     title: {en: Earlier projects, it: Progetti precedenti}
     emoji: "\U0001F5C3\uFE0F"

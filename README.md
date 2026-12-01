@@ -1,8 +1,6 @@
 <!-- software:start -->
 ### 🔬 Projects
 
-<a href="https://github.com/SMSpp-Project/smspp-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/SMSpp-Project-smspp-project-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/SMSpp-Project-smspp-project-light.svg"><img alt="smspp-project" src="assets/cards/SMSpp-Project-smspp-project-auto.svg" width="400"></picture></a>
-<a href="https://github.com/aimacode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aimacode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/aimacode-light.svg"><img alt="aimacode" src="assets/cards/aimacode-auto.svg" width="400"></picture></a>
 <a href="https://github.com/qpsolvers/qpsolvers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/qpsolvers-qpsolvers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/qpsolvers-qpsolvers-light.svg"><img alt="qpsolvers" src="assets/cards/qpsolvers-qpsolvers-auto.svg" width="400"></picture></a>
 <a href="https://github.com/dmeoli/NeuroSAT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/NeuroSAT-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/NeuroSAT-light.svg"><img alt="NeuroSAT" src="assets/cards/NeuroSAT-auto.svg" width="400"></picture></a>
 <a href="https://github.com/dmeoli/GATQSAT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/GATQSAT-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/GATQSAT-light.svg"><img alt="GATQSAT" src="assets/cards/GATQSAT-auto.svg" width="400"></picture></a>
@@ -13,6 +11,11 @@
 <a href="https://github.com/dmeoli/optiml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/optiml-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/optiml-light.svg"><img alt="optiml" src="assets/cards/optiml-auto.svg" width="400"></picture></a>
 <a href="https://github.com/SPSUnipi/pySMSpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/SPSUnipi-pySMSpp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/SPSUnipi-pySMSpp-light.svg"><img alt="pySMSpp" src="assets/cards/SPSUnipi-pySMSpp-auto.svg" width="400"></picture></a>
 <a href="https://github.com/SPSUnipi/pypsa2smspp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/SPSUnipi-pypsa2smspp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/SPSUnipi-pypsa2smspp-light.svg"><img alt="pypsa2smspp" src="assets/cards/SPSUnipi-pypsa2smspp-auto.svg" width="400"></picture></a>
+
+### 🏢 Organizations
+
+<a href="https://github.com/SMSpp-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/SMSpp-Project-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/SMSpp-Project-light.svg"><img alt="SMSpp-Project" src="assets/cards/SMSpp-Project-auto.svg" width="400"></picture></a>
+<a href="https://github.com/aimacode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aimacode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/aimacode-light.svg"><img alt="aimacode" src="assets/cards/aimacode-auto.svg" width="400"></picture></a>
 
 ### 🗃️ Earlier projects
 

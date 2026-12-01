@@ -438,6 +438,8 @@ def software(root):
                 entry = {'repo': entry}
             if 'org' in entry:
                 org = org_data(entry['org'])
+                if entry.get('description'):
+                    org['description'] = entry['description']
                 slug = entry['org']
                 write_themes(root, 'assets/cards/' + slug,
                              lambda theme: org_card(org, theme, k, kind))
