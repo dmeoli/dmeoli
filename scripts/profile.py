@@ -92,14 +92,14 @@ THEMES = {
 # the gold of the gists, so that a card stands out from the page, tells its
 # section, and gives the most weight to the organizations
 KINDS = {
-    'organizations': {'light': ('#e4d7f0', '#c0a6db'),
-                      'dark': ('#382550', '#573382')},
-    'projects': {'light': ('#ede5f4', '#cab3de'),
-                 'dark': ('#302143', '#4a2a6a')},
-    'earlier': {'light': ('#f4eff8', '#d9c9e8'),
-                'dark': ('#2b1f3c', '#40265c')},
-    'tools': {'light': ('#f9f7fc', '#e7ddf0'),
-              'dark': ('#1e162a', '#37234e')},
+    'organizations': {'light': ('#ead8f5', '#c2a0de'),
+                      'dark': ('#48295f', '#6a3f9c')},
+    'projects': {'light': ('#efe3f8', '#d2bae9'),
+                 'dark': ('#35204a', '#4d2d70')},
+    'earlier': {'light': ('#f5eefb', '#e2d6f0'),
+                'dark': ('#241634', '#3a2255')},
+    'tools': {'light': ('#fdfbfe', '#efe6f7'),
+              'dark': ('#160e20', '#2c1b3a')},
     'gist': {'light': ('#f9f3e3', '#e3d3a4'),
              'dark': ('#272114', '#5e5132'),
              'glow': ('#846f2d', '#e0c97f', '#846f2d')},
