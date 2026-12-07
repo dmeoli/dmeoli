@@ -40,7 +40,6 @@ sections:
       - qpsolvers/qpsolvers
       - NeuroSAT
       - GATQSAT
-      - vernacvla-italiae/SicilianNMT
       - abLEMON
       - ADS
       - PBeFS
