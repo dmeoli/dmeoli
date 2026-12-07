@@ -14,6 +14,12 @@ sections:
     title: {en: Organizations, it: Organizzazioni}
     emoji: "\U0001F3E2"
     repos:
+      - org: vernacvla-italiae
+        note:
+          en: Founder, with {who}, since 2022.
+          it: Fondatore, con {who}, dal 2022.
+          who: E. Wdowiak
+          url: https://www.wdowiak.me
       - org: SMSpp-Project
         description: A C++ framework for structured large-scale optimization and its submodules
         note:
@@ -27,25 +33,19 @@ sections:
           it: Maintainer, con {who}, dal 2019.
           who: P. Norvig
           url: https://norvig.com/
-      - org: vernacvla-italiae
-        note:
-          en: Founder, with {who}, since 2026.
-          it: Fondatore, con {who}, dal 2026.
-          who: E. Wdowiak
-          url: https://www.wdowiak.me
   - id: projects
     title: {en: Projects, it: Progetti}
     emoji: "\U0001F52C"
     repos:
-      - qpsolvers/qpsolvers
-      - NeuroSAT
-      - GATQSAT
       - abLEMON
       - ADS
-      - PBeFS
-      - optiml
-      - SPSUnipi/pySMSpp
       - SPSUnipi/pypsa2smspp
+      - SPSUnipi/pySMSpp
+      - NeuroSAT
+      - GATQSAT
+      - qpsolvers/qpsolvers
+      - optiml
+      - PBeFS
   - id: earlier
     title: {en: Earlier projects, it: Progetti precedenti}
     emoji: "\U0001F5C3\uFE0F"

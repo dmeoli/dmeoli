@@ -9,6 +9,17 @@
    "emoji": "🏢",
    "repos": [
     {
+     "name": "vernacvla-italiae",
+     "url": "https://github.com/vernacvla-italiae",
+     "card": "assets/cards/vernacvla-italiae",
+     "note": {
+      "en": "Founder, with {who}, since 2022.",
+      "it": "Fondatore, con {who}, dal 2022.",
+      "who": "E. Wdowiak",
+      "url": "https://www.wdowiak.me"
+     }
+    },
+    {
      "name": "SMSpp-Project",
      "url": "https://github.com/SMSpp-Project",
      "card": "assets/cards/SMSpp-Project",
@@ -29,17 +40,6 @@
       "who": "P. Norvig",
       "url": "https://norvig.com/"
      }
-    },
-    {
-     "name": "vernacvla-italiae",
-     "url": "https://github.com/vernacvla-italiae",
-     "card": "assets/cards/vernacvla-italiae",
-     "note": {
-      "en": "Founder, with {who}, since 2026.",
-      "it": "Fondatore, con {who}, dal 2026.",
-      "who": "E. Wdowiak",
-      "url": "https://www.wdowiak.me"
-     }
     }
    ]
   },
@@ -52,9 +52,27 @@
    "emoji": "🔬",
    "repos": [
     {
-     "name": "qpsolvers",
-     "url": "https://github.com/qpsolvers/qpsolvers",
-     "card": "assets/cards/qpsolvers-qpsolvers",
+     "name": "abLEMON",
+     "url": "https://github.com/dmeoli/abLEMON",
+     "card": "assets/cards/abLEMON",
+     "note": null
+    },
+    {
+     "name": "ADS",
+     "url": "https://github.com/dmeoli/ADS",
+     "card": "assets/cards/ADS",
+     "note": null
+    },
+    {
+     "name": "pypsa2smspp",
+     "url": "https://github.com/SPSUnipi/pypsa2smspp",
+     "card": "assets/cards/SPSUnipi-pypsa2smspp",
+     "note": null
+    },
+    {
+     "name": "pySMSpp",
+     "url": "https://github.com/SPSUnipi/pySMSpp",
+     "card": "assets/cards/SPSUnipi-pySMSpp",
      "note": null
     },
     {
@@ -70,21 +88,9 @@
      "note": null
     },
     {
-     "name": "abLEMON",
-     "url": "https://github.com/dmeoli/abLEMON",
-     "card": "assets/cards/abLEMON",
-     "note": null
-    },
-    {
-     "name": "ADS",
-     "url": "https://github.com/dmeoli/ADS",
-     "card": "assets/cards/ADS",
-     "note": null
-    },
-    {
-     "name": "PBeFS",
-     "url": "https://github.com/dmeoli/PBeFS",
-     "card": "assets/cards/PBeFS",
+     "name": "qpsolvers",
+     "url": "https://github.com/qpsolvers/qpsolvers",
+     "card": "assets/cards/qpsolvers-qpsolvers",
      "note": null
     },
     {
@@ -94,15 +100,9 @@
      "note": null
     },
     {
-     "name": "pySMSpp",
-     "url": "https://github.com/SPSUnipi/pySMSpp",
-     "card": "assets/cards/SPSUnipi-pySMSpp",
-     "note": null
-    },
-    {
-     "name": "pypsa2smspp",
-     "url": "https://github.com/SPSUnipi/pypsa2smspp",
-     "card": "assets/cards/SPSUnipi-pypsa2smspp",
+     "name": "PBeFS",
+     "url": "https://github.com/dmeoli/PBeFS",
+     "card": "assets/cards/PBeFS",
      "note": null
     }
    ]
