@@ -29,6 +29,17 @@
       "who": "P. Norvig",
       "url": "https://norvig.com/"
      }
+    },
+    {
+     "name": "vernacvla-italiae",
+     "url": "https://github.com/vernacvla-italiae",
+     "card": "assets/cards/vernacvla-italiae",
+     "note": {
+      "en": "Founder, with {who}, since 2026.",
+      "it": "Fondatore, con {who}, dal 2026.",
+      "who": "E. Wdowiak",
+      "url": "https://www.wdowiak.me"
+     }
     }
    ]
   },
@@ -60,8 +71,8 @@
     },
     {
      "name": "SicilianNMT",
-     "url": "https://github.com/vernacula-italiae/SicilianNMT",
-     "card": "assets/cards/SicilianNMT",
+     "url": "https://github.com/vernacvla-italiae/SicilianNMT",
+     "card": "assets/cards/vernacvla-italiae-SicilianNMT",
      "note": null
     },
     {

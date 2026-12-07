@@ -27,6 +27,12 @@ sections:
           it: Maintainer, con {who}, dal 2019.
           who: P. Norvig
           url: https://norvig.com/
+      - org: vernacvla-italiae
+        note:
+          en: Founder, with {who}, since 2026.
+          it: Fondatore, con {who}, dal 2026.
+          who: E. Wdowiak
+          url: https://www.wdowiak.me
   - id: projects
     title: {en: Projects, it: Progetti}
     emoji: "\U0001F52C"
@@ -34,7 +40,7 @@ sections:
       - qpsolvers/qpsolvers
       - NeuroSAT
       - GATQSAT
-      - SicilianNMT
+      - vernacvla-italiae/SicilianNMT
       - abLEMON
       - ADS
       - PBeFS
