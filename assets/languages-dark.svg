@@ -7,8 +7,8 @@
 <rect class="b" style="animation-delay:0.10s" x="112" y="35" width="20.9" height="12" rx="2" fill="#d4b9eb"><title>TeX: 5.5%</title></rect>
 <text class="p" style="animation-delay:0.90s" x="138.9" y="44" fill="#b4b9c0">5.5%</text>
 <text x="104" y="70" text-anchor="end" fill="#e6edf3">Python</text>
-<rect class="b" style="animation-delay:0.20s" x="112" y="61" width="19.9" height="12" rx="2" fill="#d4b9eb"><title>Python: 5.2%</title></rect>
-<text class="p" style="animation-delay:1.00s" x="137.9" y="70" fill="#b4b9c0">5.2%</text>
+<rect class="b" style="animation-delay:0.20s" x="112" y="61" width="19.8" height="12" rx="2" fill="#d4b9eb"><title>Python: 5.2%</title></rect>
+<text class="p" style="animation-delay:1.00s" x="137.8" y="70" fill="#b4b9c0">5.2%</text>
 <text x="104" y="96" text-anchor="end" fill="#e6edf3">Prolog</text>
 <rect class="b" style="animation-delay:0.30s" x="112" y="87" width="7.0" height="12" rx="2" fill="#d4b9eb"><title>Prolog: 1.8%</title></rect>
 <text class="p" style="animation-delay:1.10s" x="125.0" y="96" fill="#b4b9c0">1.8%</text>
