@@ -14,12 +14,6 @@ sections:
     title: {en: Organizations, it: Organizzazioni}
     emoji: "\U0001F3E2"
     repos:
-      - org: vernacvla-italiae
-        note:
-          en: Founder, with {who}, since 2022.
-          it: Fondatore, con {who}, dal 2022.
-          who: E. Wdowiak
-          url: https://www.wdowiak.me
       - org: SMSpp-Project
         description: A C++ framework for structured large-scale optimization and its submodules
         note:
@@ -27,6 +21,12 @@ sections:
           it: Co-lead maintainer, con {who}, dal 2021.
           who: A. Frangioni
           url: https://pages.di.unipi.it/frangio/
+      - org: vernacvla-italiae
+        note:
+          en: Founder, with {who}, since 2022.
+          it: Fondatore, con {who}, dal 2022.
+          who: E. Wdowiak
+          url: https://www.wdowiak.me
       - org: aimacode
         note:
           en: Maintainer, with {who}, since 2019.

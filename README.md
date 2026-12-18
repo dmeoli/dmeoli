@@ -1,8 +1,8 @@
 <!-- software:start -->
 ### 🏢 Organizations
 
-<a href="https://github.com/vernacvla-italiae"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/vernacvla-italiae-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/vernacvla-italiae-light.svg"><img alt="vernacvla-italiae" src="assets/cards/vernacvla-italiae-auto.svg" width="400"></picture></a>
 <a href="https://github.com/SMSpp-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/SMSpp-Project-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/SMSpp-Project-light.svg"><img alt="SMSpp-Project" src="assets/cards/SMSpp-Project-auto.svg" width="400"></picture></a>
+<a href="https://github.com/vernacvla-italiae"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/vernacvla-italiae-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/vernacvla-italiae-light.svg"><img alt="vernacvla-italiae" src="assets/cards/vernacvla-italiae-auto.svg" width="400"></picture></a>
 <a href="https://github.com/aimacode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aimacode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/aimacode-light.svg"><img alt="aimacode" src="assets/cards/aimacode-auto.svg" width="400"></picture></a>
 
 ### 🔬 Projects

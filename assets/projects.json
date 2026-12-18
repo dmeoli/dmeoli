@@ -9,17 +9,6 @@
    "emoji": "🏢",
    "repos": [
     {
-     "name": "vernacvla-italiae",
-     "url": "https://github.com/vernacvla-italiae",
-     "card": "assets/cards/vernacvla-italiae",
-     "note": {
-      "en": "Founder, with {who}, since 2022.",
-      "it": "Fondatore, con {who}, dal 2022.",
-      "who": "E. Wdowiak",
-      "url": "https://www.wdowiak.me"
-     }
-    },
-    {
      "name": "SMSpp-Project",
      "url": "https://github.com/SMSpp-Project",
      "card": "assets/cards/SMSpp-Project",
@@ -28,6 +17,17 @@
       "it": "Co-lead maintainer, con {who}, dal 2021.",
       "who": "A. Frangioni",
       "url": "https://pages.di.unipi.it/frangio/"
+     }
+    },
+    {
+     "name": "vernacvla-italiae",
+     "url": "https://github.com/vernacvla-italiae",
+     "card": "assets/cards/vernacvla-italiae",
+     "note": {
+      "en": "Founder, with {who}, since 2022.",
+      "it": "Fondatore, con {who}, dal 2022.",
+      "who": "E. Wdowiak",
+      "url": "https://www.wdowiak.me"
      }
     },
     {
